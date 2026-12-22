@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Question 44 (arXiv:2610.22248): Galois Cohomology H¹(k, Aut(A)) and Twisted Forms of Perfect Evolution Algebras",
+  "description": "<p>This work resolves both parts of Question 44 (<em>Forms</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking to compute <em>H</em>¹(<em>k</em>, <strong>Aut</strong>(<em>A</em>)) for a perfect evolution <em>k</em>-algebra <em>A</em> in terms of its graph Γ and Kummer groups <em>k</em>×/(<em>k</em>×)^<em>N</em>, and to determine which twisted forms of <em>A</em> are again evolution algebras.</p><p>For a finite-dimensional perfect evolution <em>k</em>-algebra <em>A</em> with weakly connected components Γ₁, …, Γₘ of balances <em>h</em>₁, …, <em>h</em>ₘ ≥ 1 and Elduque–Labra sequence 1 → <strong>D</strong> → <strong>Aut</strong>(<em>A</em>) → Π → 1 (<strong>D</strong> ≅ ∏ μ(2^<em>h</em>ⱼ − 1)), we prove that a twisted form <em>A</em>(α) is again an evolution algebra over <em>k</em> iff ρ*([α]) = [1] ∈ <em>H</em>¹(<em>k</em>, Π), equivalently [α] ∈ im(<em>H</em>¹(<em>k</em>, <strong>D</strong>) → <em>H</em>¹(<em>k</em>, <strong>Aut</strong>(<em>A</em>))); every such form is again perfect with the exact same graph Γ. Decomposing <em>H</em>¹(<em>k</em>, <strong>Aut</strong>(<em>A</em>)) along ρ*, the trivial fiber (all evolution forms) is the quotient of ∏ⱼ <em>k</em>×/(<em>k</em>×)^(2^<em>h</em>ⱼ − 1) by the twisted Π-action, while a general fiber over [ψ] ∈ <em>H</em>¹(<em>k</em>, Π) is non-empty iff the <em>H</em>² obstruction Δ([ψ]) vanishes, in which case it is the quotient of <em>H</em>¹(<em>k</em>, <strong>D</strong>^ψ) by <em>C</em>(Π, ψ), with an explicit norm-twisted Kummer formula over ψ-orbits.</p><p>The characteristic-free proofs (including Dedekind's lemma, Hilbert's Theorem 90, Serre twisting, and Kummer theory) are formalized in <code>EvolutionForms.lean</code> (2,722 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, with a Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-forms-q44-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "Galois cohomology",
+    "twisted forms",
+    "Kummer theory",
+    "Hilbert Theorem 90",
+    "algebraic groups"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
